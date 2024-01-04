@@ -4,7 +4,7 @@
 
 **Low-Level Frontend System Designs (Component Designs)**
 
-* Typeahead Widget
+* [Typeahead Widget](https://github.com/LRharlekin/sdd/wiki/Typeahead)
 * Data Table
 * Infinite Scroll
 * Polling Widget
