@@ -2,7 +2,7 @@
 
 * Overview
 
-**Low-Level Frontend System Designs / Component Designs**
+**Low-Level Frontend System Designs (Component Designs)**
 
 * Typeahead Widget
 * Data Table
