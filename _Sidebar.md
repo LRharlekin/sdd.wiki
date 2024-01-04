@@ -6,7 +6,7 @@ Intro to this entire collection of *Software Design Documents* ("SDD").
 
 **Component Design Documents**
 
-Low-level frontend SDDs of specific features, widgets, components, etc.
+Detailed, low-level Frontend SDDs of common features, widgets, components, etc.
 
 * [Typeahead Widget](https://github.com/LRharlekin/sdd/wiki/Typeahead)
 * Data Table
