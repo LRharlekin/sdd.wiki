@@ -1,12 +1,12 @@
 **Overview**
 
-* [Start here](https://github.com/LRharlekin/sdd/wiki/Welcome-to-my-SDD-Wiki)
+An introduction to this entire collection of *Software Design Documents* ("SDD").
 
-An introduction to this entire collection of Software Design Documents ("SDD").
+* [Start here](https://github.com/LRharlekin/sdd/wiki/Welcome-to-my-SDD-Wiki)
 
 **Component Design Documents**
 
-Low-level frontend system designs of specific features, widgets, components, etc.
+Low-level frontend SDDs of specific features, widgets, components, etc.
 
 * [Typeahead Widget](https://github.com/LRharlekin/sdd/wiki/Typeahead)
 * Data Table
@@ -14,7 +14,7 @@ Low-level frontend system designs of specific features, widgets, components, etc
 * Polling Widget
 * Masonry Layout ("The Pinterest Layout")
 
-**High-Level Frontend Software Design Documents**
+**High-Level Frontend SDDs**
 
 Product design documents for entire apps.
 
