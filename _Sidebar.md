@@ -2,7 +2,7 @@
 
 Intro to this entire collection of *Software Design Documents* ("SDD").
 
-* [Start here](https://github.com/LRharlekin/sdd/wiki/Welcome-to-my-SDD-Wiki)
+* [Start Here](https://github.com/LRharlekin/sdd/wiki/Welcome-to-my-SDD-Wiki)
 
 # Frontend System Design
 
